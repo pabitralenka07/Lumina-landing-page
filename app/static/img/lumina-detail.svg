@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="detail-svg-title">
+  <title id="detail-svg-title">Lumina touch controls and optical diffuser close-up</title>
+  <defs>
+    <linearGradient id="detailBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="kelvinBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#fde68a" />
+      <stop offset="100%" stop-color="#e0f2fe" />
+    </linearGradient>
+    <radialGradient id="dialGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" rx="24" fill="url(#detailBg)" />
+
+  <!-- Ambient glow behind dial -->
+  <circle cx="290" cy="270" r="190" fill="url(#dialGlow)" />
+
+  <!-- Capacitive touch control ring -->
+  <circle cx="290" cy="270" r="138" fill="#334155" stroke="#475569" stroke-width="4" />
+  <circle cx="290" cy="270" r="106" fill="#0f172a" stroke="#64748b" stroke-width="2" />
+  <!-- Active amber arc -->
+  <path d="M290,148 A122,122 0 1,1 182,326" fill="none" stroke="#f59e0b" stroke-width="10" stroke-linecap="round" />
+  <circle cx="182" cy="326" r="11" fill="#fef3c7" stroke="#b45309" stroke-width="4" />
+
+  <!-- Center touch icon & ambient light sensor -->
+  <circle cx="290" cy="230" r="7" fill="#38bdf8" />
+  <text x="290" y="275" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700">3400K</text>
+  <text x="290" y="306" text-anchor="middle" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="16">Auto-Dimming Active</text>
+
+  <!-- Callout cards on right -->
+  <g transform="translate(475,135)">
+    <rect width="265" height="96" rx="14" fill="#1e293b" stroke="#475569" stroke-width="2" />
+    <text x="22" y="34" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">AMBIENT SENSOR</text>
+    <text x="22" y="60" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Balances brightness with</text>
+    <text x="22" y="80" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">changing room light.</text>
+  </g>
+
+  <g transform="translate(475,255)">
+    <rect width="265" height="110" rx="14" fill="#1e293b" stroke="#475569" stroke-width="2" />
+    <text x="22" y="34" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">SPECTRUM TUNING</text>
+    <rect x="22" y="54" width="220" height="14" rx="7" fill="url(#kelvinBar)" />
+    <text x="22" y="92" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13">2700K Warm</text>
+    <text x="162" y="92" fill="#cbd5e1" font-family="system-ui, -apple-system, sans-serif" font-size="13">5000K Day</text>
+  </g>
+
+  <g transform="translate(475,390)">
+    <rect width="265" height="88" rx="14" fill="#1e293b" stroke="#475569" stroke-width="2" />
+    <text x="22" y="34" fill="#fbbf24" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">HONEYCOMB OPTIC</text>
+    <text x="22" y="60" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="14">Recessed louver shields eyes</text>
+  </g>
+</svg>

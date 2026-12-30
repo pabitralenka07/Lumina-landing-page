@@ -1,0 +1,210 @@
+{
+  "meta": {
+    "title": "Lumina — Smart Reading Lamp (Demo Product)",
+    "description": "Lumina is a fictional smart reading lamp designed for focused, glare-free reading with adaptive brightness and warm-to-daylight color tuning.",
+    "theme_color": "#b45309",
+    "og_image": "/static/img/lumina-hero.svg",
+    "og_image_alt": "Illustration of the Lumina smart reading lamp casting warm, even light across an open book"
+  },
+  "brand": {
+    "name": "Lumina",
+    "tagline": "Calm, balanced light built for long reading sessions.",
+    "demo_badge": "Fictional Demo Product"
+  },
+  "nav": {
+    "links": [
+      {"label": "Features", "href": "#features"},
+      {"label": "Benefits", "href": "#benefits"},
+      {"label": "FAQ", "href": "#faq"},
+      {"label": "Contact", "href": "#contact"}
+    ],
+    "cta_label": "Buy now"
+  },
+  "hero": {
+    "eyebrow": "Adaptive Desk & Reading Lighting",
+    "headline": "Read late into the evening without harsh glare or eye fatigue.",
+    "value_proposition": "Lumina pairs a flicker-free optical diffuser with automatic ambient light sensing so every page stays crisp, comfortable, and evenly lit from morning study to midnight reading.",
+    "primary_cta": "Buy now",
+    "secondary_cta": "See features"
+  },
+  "gallery_section": {
+    "heading": "Designed for every corner of your desk",
+    "intro": "Explore the lamp's silhouette, touch controls, and evening lighting profile."
+  },
+  "images": [
+    {
+      "id": "hero",
+      "label": "Studio profile",
+      "src": "/static/img/lumina-hero.svg",
+      "alt": "Lumina smart reading lamp with matte slate base, articulated arm, and warm light beam over an open book",
+      "caption": "Articulated aluminum arm and precision diffuser built to keep the light on your book, not in your eyes.",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": "detail",
+      "label": "Controls & optics",
+      "src": "/static/img/lumina-detail.svg",
+      "alt": "Close-up illustration of Lumina's capacitive dimmer ring, ambient light sensor, and 2700K to 5000K color scale",
+      "caption": "Smooth touch dimmer ring and wide-spectrum tuning from warm 2700K evening amber to crisp 5000K daylight.",
+      "width": 800,
+      "height": 600
+    },
+    {
+      "id": "in-use",
+      "label": "Evening reading",
+      "src": "/static/img/lumina-in-use.svg",
+      "alt": "Evening desk scene showing Lumina lighting an open book beside a mug without screen glare",
+      "caption": "Focused asymmetric beam illuminates pages evenly while leaving surrounding screens glare-free.",
+      "width": 800,
+      "height": 600
+    }
+  ],
+  "features_section": {
+    "heading": "Thoughtful hardware features",
+    "intro": "Every detail of Lumina is engineered for steady, comfortable illumination.",
+    "items": [
+      {
+        "icon": "sun",
+        "title": "Continuous Color Tuning",
+        "description": "Glide smoothly between warm 2700K evening light and clear 5000K daylight."
+      },
+      {
+        "icon": "eye",
+        "title": "Flicker-Free Optical Diffuser",
+        "description": "Constant-current LED driver eliminates high-frequency flicker and harsh hotspots."
+      },
+      {
+        "icon": "sensor",
+        "title": "Ambient Light Auto-Balance",
+        "description": "Built-in room sensor adjusts output automatically as daylight fades."
+      },
+      {
+        "icon": "beam",
+        "title": "Asymmetric Glare Shield",
+        "description": "Recessed honeycomb optic directs light onto pages and away from nearby screens."
+      },
+      {
+        "icon": "arm",
+        "title": "Counterbalanced Articulated Arm",
+        "description": "Position the lamp head cleanly with one hand; precision hinges stay put."
+      },
+      {
+        "icon": "clock",
+        "title": "Wind-Down Reading Timer",
+        "description": "Optional 45-minute gentle fade reminds you when it is time to rest."
+      },
+      {
+        "icon": "cable",
+        "title": "Braided USB-C Power",
+        "description": "Single low-profile braided cable keeps your desk uncluttered and simple."
+      }
+    ]
+  },
+  "benefits_section": {
+    "heading": "Why Lumina belongs on your desk",
+    "intro": "Better lighting changes how you feel after an hour of reading, studying, or journaling.",
+    "items": [
+      {
+        "title": "Finish chapters without tired, strained eyes",
+        "outcome": "Instead of squinting under dim overhead bulbs or harsh bare LEDs, your eyes stay relaxed through long reading blocks because contrast remains steady across the whole page.",
+        "tied_feature": "Delivered by: Flicker-Free Optical Diffuser & Ambient Light Auto-Balance"
+      },
+      {
+        "title": "Keep your sleep rhythm intact after dark",
+        "outcome": "Shift to low-glare warm amber light in the evening so your workspace feels calm and welcoming before bed rather than bright and clinical.",
+        "tied_feature": "Delivered by: Continuous Color Tuning & Wind-Down Reading Timer"
+      },
+      {
+        "title": "Read next to a monitor or partner undisturbed",
+        "outcome": "Light lands cleanly on your book, notebook, or sketchpad instead of bouncing off glass displays or spilling across the entire room.",
+        "tied_feature": "Delivered by: Asymmetric Glare Shield & Counterbalanced Articulated Arm"
+      },
+      {
+        "title": "Enjoy an uncluttered table you look forward to using",
+        "outcome": "A weighted compact base and single braided cable free up space for notebooks, mugs, and books without bulky power bricks.",
+        "tied_feature": "Delivered by: Braided USB-C Power"
+      }
+    ]
+  },
+  "social_proof": {
+    "heading": "Sample feedback (placeholder text)",
+    "disclaimer": "Illustrative placeholder notes for layout demonstration only — not real customer reviews.",
+    "items": [
+      {
+        "quote": "\"Sample placeholder note: Even light across large hardcover pages makes late-night reading noticeably calmer on the eyes.\"",
+        "label": "Placeholder note 1 — Evening Reader"
+      },
+      {
+        "quote": "\"Sample placeholder note: The directional hood keeps light on my notebook without washing out my laptop display.\"",
+        "label": "Placeholder note 2 — Desk Setup"
+      }
+    ]
+  },
+  "purchase": {
+    "heading": "Reserve Lumina (Mock Demo Checkout)",
+    "subheading": "Everything you need in the box: Lumina lamp, braided USB-C cable, and wall adapter.",
+    "price_cents": 12900,
+    "currency": "USD",
+    "unit_label": "per lamp",
+    "max_quantity": 10,
+    "cta_label": "Buy now",
+    "policy_note": "Sample policy text: Orders in this demo include a fictional 30-day home trial and free standard shipping on subtotals of $150.00 or more ($9.00 flat shipping below $150.00). This is a demo site; no real orders, shipments, or charges occur.",
+    "demo_notice": "Demo checkout only: no payment card fields are present and no payment will be taken."
+  },
+  "faq_section": {
+    "heading": "Frequently asked questions",
+    "intro": "Answers to common questions about the fictional Lumina lamp and this demo site.",
+    "items": [
+      {
+        "question": "Is Lumina a real product I can buy here?",
+        "answer": "No. Lumina is a fictional smart reading lamp created for this demo landing page. Submitting the checkout form generates a demo order reference only and takes no payment."
+      },
+      {
+        "question": "What color temperatures does Lumina support?",
+        "answer": "In the product concept, Lumina tunes smoothly from warm 2700K evening light up to neutral 5000K daylight for detailed daytime study."
+      },
+      {
+        "question": "Does the lamp work without an app or Wi-Fi?",
+        "answer": "Yes. All brightness, color temperature, auto-dimming, and wind-down timer controls sit directly on the anodized touch ring—no app or account required."
+      },
+      {
+        "question": "How is shipping and tax calculated in the demo checkout?",
+        "answer": "The Flask backend computes totals exclusively from server-side rules: $129.00 per lamp, $9.00 flat shipping (or free at $150.00+ subtotal), plus 8% estimated tax."
+      },
+      {
+        "question": "Are real emails sent when I submit the contact or signup form?",
+        "answer": "No. Contact messages are saved to a local SQLite database and logged to a local demo outbox file without sending external email."
+      },
+      {
+        "question": "How tall is the lamp and how much desk space does it need?",
+        "answer": "The concept footprint uses a compact 14 cm weighted circular base and reaches up to 46 cm in height with full horizontal reach over open books."
+      },
+      {
+        "question": "Can I swap Lumina for another product?",
+        "answer": "Yes. All headings, images, features, benefits, pricing, and FAQ items live in a single data file (app/data/product.json) so swapping products requires editing one file."
+      }
+    ]
+  },
+  "signup_section": {
+    "heading": "Get notified about updates",
+    "intro": "Receive occasional demo release notes when new Lumina hardware updates are published.",
+    "email_label": "Email address",
+    "email_placeholder": "you@example.com",
+    "consent_label": "Yes, record my email for demo product update notifications.",
+    "submit_label": "Notify me"
+  },
+  "contact_section": {
+    "heading": "Questions? Get in touch",
+    "intro": "Reach our fictional product team directly by email or leave a note using the form below.",
+    "email": "hello@example.com",
+    "email_label": "Direct email",
+    "form_heading": "Send a message",
+    "submit_label": "Send message"
+  },
+  "footer": {
+    "copyright": "© 2026 Lumina Demo. Fictional product showcase.",
+    "back_to_top_label": "Back to top",
+    "demo_disclaimer": "Demo application: Lumina is a fictional product. No real purchases are processed, no payment cards are collected, and no external emails are sent."
+  }
+}
